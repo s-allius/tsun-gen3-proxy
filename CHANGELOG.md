@@ -13,6 +13,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.17.0] - 2026-12-01
 
+### Changed
+
+- Update dependency tzlocal to v5.4.5
+- Update dependency Babel to v2.19.0
+
+## [0.17.0] - 2026-12-01
+
 ### Added
 
 - Close zombie connections [#700](https://github.com/s-allius/tsun-gen3-proxy/issues/700)
